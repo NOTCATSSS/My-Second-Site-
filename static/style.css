@@ -1,0 +1,21 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; text-align: center; }
+nav { padding: 1rem; background: #1a1a2e; }
+nav a { color: #eee; margin: 0 1rem; text-decoration: none; }
+nav a:hover { color: #00d9ff; }
+section { padding: 4rem 1rem; min-height: 60vh; }
+.hero { background: linear-gradient(135deg, #16213e, #0f3460); color: #fff; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 0.5rem; animation: fadeIn 1s; }
+.hero p { margin-bottom: 1rem; animation: fadeIn 1s 0.2s both; }
+.btn { display: inline-block; padding: 0.6rem 1.2rem; background: #e94560; color: #fff; border-radius: 8px; text-decoration: none; animation: fadeIn 1s 0.4s both; }
+.btn:hover { background: #ff6b6b; transform: scale(1.05); transition: 0.3s; }
+#hakkimda { background: #f8f9fa; }
+#hakkimda span { font-size: 2rem; margin: 0 0.5rem; display: inline-block; }
+#hakkimda span:hover { transform: scale(1.2); transition: 0.3s; }
+.cards { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+.card { padding: 1.5rem 2rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 140px; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); transition: 0.3s; }
+#iletisim a { font-size: 2rem; margin: 0 1rem; color: #1a1a2e; }
+#iletisim a:hover { color: #e94560; transform: scale(1.2); transition: 0.3s; }
+footer { padding: 1rem; background: #1a1a2e; color: #888; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
